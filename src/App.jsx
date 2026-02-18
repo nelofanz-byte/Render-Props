@@ -1,4 +1,4 @@
-import MouseTracker from "./components/MouseTracker";
+import MouseTracker from "./MouseTracker.jsx";
 export default function App() {
   return (
     <div style={{ display: "flex", flexDirection: "column" }}>
